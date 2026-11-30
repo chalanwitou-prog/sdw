@@ -114,6 +114,14 @@ lucide-react/dist/esm/icons/arrow-down-a-z.js:
    * See the LICENSE file in the root directory of this source tree.
    */
 
+lucide-react/dist/esm/icons/arrow-down-to-line.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
 lucide-react/dist/esm/icons/arrow-down-z-a.js:
   /**
    * @license lucide-react v0.475.0 - ISC
@@ -139,6 +147,14 @@ lucide-react/dist/esm/icons/arrow-right.js:
    */
 
 lucide-react/dist/esm/icons/arrow-up.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
+lucide-react/dist/esm/icons/ban.js:
   /**
    * @license lucide-react v0.475.0 - ISC
    *
@@ -283,6 +299,14 @@ lucide-react/dist/esm/icons/eye.js:
    */
 
 lucide-react/dist/esm/icons/file-archive.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
+lucide-react/dist/esm/icons/file-output.js:
   /**
    * @license lucide-react v0.475.0 - ISC
    *
@@ -442,6 +466,14 @@ lucide-react/dist/esm/icons/loader-circle.js:
    * See the LICENSE file in the root directory of this source tree.
    */
 
+lucide-react/dist/esm/icons/merge.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
 lucide-react/dist/esm/icons/pencil.js:
   /**
    * @license lucide-react v0.475.0 - ISC
@@ -467,6 +499,14 @@ lucide-react/dist/esm/icons/plus.js:
    */
 
 lucide-react/dist/esm/icons/redo-2.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
+lucide-react/dist/esm/icons/replace.js:
   /**
    * @license lucide-react v0.475.0 - ISC
    *
@@ -546,6 +586,14 @@ lucide-react/dist/esm/icons/sparkles.js:
    * See the LICENSE file in the root directory of this source tree.
    */
 
+lucide-react/dist/esm/icons/square-split-horizontal.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
 lucide-react/dist/esm/icons/square.js:
   /**
    * @license lucide-react v0.475.0 - ISC
@@ -563,6 +611,14 @@ lucide-react/dist/esm/icons/star.js:
    */
 
 lucide-react/dist/esm/icons/table-2.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
+lucide-react/dist/esm/icons/table-properties.js:
   /**
    * @license lucide-react v0.475.0 - ISC
    *
@@ -611,6 +667,14 @@ lucide-react/dist/esm/icons/wand-sparkles.js:
    */
 
 lucide-react/dist/esm/icons/wifi-off.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
+lucide-react/dist/esm/icons/workflow.js:
   /**
    * @license lucide-react v0.475.0 - ISC
    *
