@@ -210,6 +210,22 @@ lucide-react/dist/esm/icons/circle-check.js:
    * See the LICENSE file in the root directory of this source tree.
    */
 
+lucide-react/dist/esm/icons/clipboard-paste.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
+lucide-react/dist/esm/icons/cloud-off.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
 lucide-react/dist/esm/icons/code-xml.js:
   /**
    * @license lucide-react v0.475.0 - ISC
@@ -547,6 +563,14 @@ lucide-react/dist/esm/icons/scissors.js:
    */
 
 lucide-react/dist/esm/icons/search.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
+lucide-react/dist/esm/icons/settings-2.js:
   /**
    * @license lucide-react v0.475.0 - ISC
    *
