@@ -1,7 +1,7 @@
 // Offline cache + "no data leaves this PC" guard.
-const VERSION = 'e02340445e7d';
-const CACHE = 'sdw-p0-' + VERSION;
-const FILES = ["./","app.js","duckdb/duckdb-browser-eh.worker.js","duckdb/duckdb-eh.wasm","icon-192.png","icon-512.png","manifest.webmanifest"];
+const VERSION = 'f548f02d4a83';
+const CACHE = 'sdw-app-' + VERSION;
+const FILES = ["./","app.css","app.js","duckdb/duckdb-browser-eh.worker.js","duckdb/duckdb-eh.wasm","icon-192.png","icon-512.png","manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
@@ -9,7 +9,7 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
-    for (const key of await caches.keys()) if (key !== CACHE) await caches.delete(key);
+    for (const key of await caches.keys()) if (key.startsWith('sdw-app-') && key !== CACHE) await caches.delete(key);
     await self.clients.claim();
   })());
 });
@@ -26,14 +26,15 @@ self.addEventListener('fetch', (event) => {
     const cache = await caches.open(CACHE);
     const hit = await cache.match(event.request, { ignoreSearch: true });
     if (hit) return hit;
-    if (event.request.mode === 'navigate') {
-      const page = await cache.match('./');
-      if (page) return page;
+    try {
+      return await fetch(event.request);
+    } catch (err) {
+      const scope = new URL(self.registration.scope);
+      if (event.request.mode === 'navigate' && url.pathname === scope.pathname) {
+        const page = await cache.match('./');
+        if (page) return page;
+      }
+      throw err;
     }
-    return fetch(event.request);
   })());
-});
-
-self.addEventListener('message', (event) => {
-  if (event.data === 'version') event.source.postMessage({ version: VERSION, files: FILES.length });
 });
