@@ -162,6 +162,14 @@ lucide-react/dist/esm/icons/arrow-up.js:
    * See the LICENSE file in the root directory of this source tree.
    */
 
+lucide-react/dist/esm/icons/badge-check.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
 lucide-react/dist/esm/icons/ban.js:
   /**
    * @license lucide-react v0.475.0 - ISC
@@ -450,6 +458,14 @@ lucide-react/dist/esm/icons/key-round.js:
    * See the LICENSE file in the root directory of this source tree.
    */
 
+lucide-react/dist/esm/icons/languages.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
 lucide-react/dist/esm/icons/layout-grid.js:
   /**
    * @license lucide-react v0.475.0 - ISC
@@ -539,6 +555,14 @@ lucide-react/dist/esm/icons/plus.js:
    */
 
 lucide-react/dist/esm/icons/redo-2.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
+lucide-react/dist/esm/icons/refresh-cw.js:
   /**
    * @license lucide-react v0.475.0 - ISC
    *
