@@ -1,5 +1,5 @@
 // Offline cache + "no data leaves this PC" guard.
-const VERSION = 'f548f02d4a83';
+const VERSION = '37eaf0355e4d';
 const CACHE = 'sdw-app-' + VERSION;
 const FILES = ["./","app.css","app.js","duckdb/duckdb-browser-eh.worker.js","duckdb/duckdb-eh.wasm","icon-192.png","icon-512.png","manifest.webmanifest"];
 
