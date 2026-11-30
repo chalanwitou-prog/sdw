@@ -98,6 +98,14 @@ lucide-react/dist/esm/createLucideIcon.js:
    * See the LICENSE file in the root directory of this source tree.
    */
 
+lucide-react/dist/esm/icons/archive.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
 lucide-react/dist/esm/icons/arrow-down-a-z.js:
   /**
    * @license lucide-react v0.475.0 - ISC
@@ -218,6 +226,14 @@ lucide-react/dist/esm/icons/copy.js:
    * See the LICENSE file in the root directory of this source tree.
    */
 
+lucide-react/dist/esm/icons/database-backup.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
 lucide-react/dist/esm/icons/database.js:
   /**
    * @license lucide-react v0.475.0 - ISC
@@ -259,6 +275,14 @@ lucide-react/dist/esm/icons/eye-off.js:
    */
 
 lucide-react/dist/esm/icons/eye.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
+lucide-react/dist/esm/icons/file-archive.js:
   /**
    * @license lucide-react v0.475.0 - ISC
    *
@@ -522,6 +546,14 @@ lucide-react/dist/esm/icons/sparkles.js:
    * See the LICENSE file in the root directory of this source tree.
    */
 
+lucide-react/dist/esm/icons/square.js:
+  /**
+   * @license lucide-react v0.475.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
 lucide-react/dist/esm/icons/star.js:
   /**
    * @license lucide-react v0.475.0 - ISC
@@ -609,9 +641,3 @@ lucide-react/dist/esm/lucide-react.js:
    * This source code is licensed under the ISC license.
    * See the LICENSE file in the root directory of this source tree.
    */
-
-xlsx/xlsx.mjs:
-  /*! xlsx.js (C) 2013-present SheetJS -- http://sheetjs.com */
-
-xlsx/xlsx.mjs:
-  /*! sheetjs (C) 2013-present SheetJS -- http://sheetjs.com */

@@ -1,7 +1,7 @@
 // Offline cache + "no data leaves this PC" guard.
-const VERSION = '37eaf0355e4d';
+const VERSION = '5e44cb345511';
 const CACHE = 'sdw-app-' + VERSION;
-const FILES = ["./","app.css","app.js","duckdb/duckdb-browser-eh.worker.js","duckdb/duckdb-eh.wasm","icon-192.png","icon-512.png","manifest.webmanifest"];
+const FILES = ["./","app.css","app.js","duckdb/duckdb-browser-eh.worker.js","duckdb/duckdb-eh.wasm","duckdb/ext/v1.4.3/wasm_eh/json.duckdb_extension.wasm","duckdb/ext/v1.4.3/wasm_eh/parquet.duckdb_extension.wasm","icon-192.png","icon-512.png","manifest.webmanifest","xlsx-worker.js"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
